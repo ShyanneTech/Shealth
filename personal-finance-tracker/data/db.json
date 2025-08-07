@@ -1,0 +1,60 @@
+{
+  "expenses": [
+    {
+      "id": "1",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "2",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "3",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "4",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "5",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "6",
+      "title": "DAC DUES",
+      "amount": "18000",
+      "date": "09/23/2025"
+    },
+    {
+      "id": "f74a",
+      "title": "tststs",
+      "amount": "2222",
+      "date": "11/11/2025"
+    },
+    {
+      "id": "b8f4",
+      "title": "dddd",
+      "amount": "44",
+      "date": "11/12/5666"
+    }
+  ],
+  "logindetails": [
+    {
+      "name": "Sharon",
+      "email": "sharonoladipo85@gmail.com",
+      "title": "tillforever'29",
+      "id": "cf04"
+    }
+  ]
+}
